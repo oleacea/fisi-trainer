@@ -2,7 +2,11 @@
 
 **Offline-Lern-App für Android zur IHK-Abschlussprüfung Fachinformatik Systemintegration, entwickelt mit Claude Code.**
 
-<!-- Video einfügen -->
+
+
+https://github.com/user-attachments/assets/22ecec28-b5b9-4699-84dd-86684bc45bf9
+
+
 
 <p>
 <img src="screenshots/LernApp_01_Startseite.png" width="240" alt="Startseite">
